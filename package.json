@@ -1,0 +1,27 @@
+{
+  "name": "autoflow-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AutoFlow: Prompt-Driven Intelligent Workflow Automation System Using Open-Source Technologies",
+  "workspaces": [
+    "frontend"
+  ],
+  "scripts": {
+    "dev:frontend": "cd frontend && npm run dev",
+    "build:frontend": "cd frontend && npm run build",
+    "test:backend": "cd backend && python -m pytest ../tests",
+    "docker:up": "docker-compose up --build",
+    "docker:down": "docker-compose down"
+  },
+  "keywords": [
+    "workflow",
+    "automation",
+    "autoflow",
+    "langchain",
+    "ollama",
+    "fastapi",
+    "react"
+  ],
+  "author": "AutoFlow Team",
+  "license": "MIT"
+}

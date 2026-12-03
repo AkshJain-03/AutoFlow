@@ -1,0 +1,51 @@
+{
+  "campaign_name": "Cold Outreach Campaign",
+  "generated_at": "2026-08-11T06:59:13.295571+00:00",
+  "total_drafts": 4,
+  "queue": [
+    {
+      "queue_id": 1,
+      "recipient_name": "Sarah Connor",
+      "recipient_email": "sarah.connor@cyberdyne.io",
+      "company": "Cyberdyne Systems",
+      "role": "VP of Technology",
+      "subject": "Exclusive AI Automation Partnership for Cyberdyne Systems",
+      "draft_path": "/Users/akshjain/AutoFlow/usecase_simulations/cold_email_campaign/outbox/cold_email_1_sarah_connor_at_cyberdyne_io.eml",
+      "status": "queued",
+      "created_at": "2026-08-11T06:59:13.294327+00:00"
+    },
+    {
+      "queue_id": 2,
+      "recipient_name": "Marcus Vance",
+      "recipient_email": "m.vance@apexai.tech",
+      "company": "Apex AI Labs",
+      "role": "Head of Engineering",
+      "subject": "Exclusive AI Automation Partnership for Apex AI Labs",
+      "draft_path": "/Users/akshjain/AutoFlow/usecase_simulations/cold_email_campaign/outbox/cold_email_2_m_vance_at_apexai_tech.eml",
+      "status": "queued",
+      "created_at": "2026-08-11T06:59:13.294747+00:00"
+    },
+    {
+      "queue_id": 3,
+      "recipient_name": "Elena Rostova",
+      "recipient_email": "elena@quantumscale.org",
+      "company": "QuantumScale",
+      "role": "Chief Product Officer",
+      "subject": "Exclusive AI Automation Partnership for QuantumScale",
+      "draft_path": "/Users/akshjain/AutoFlow/usecase_simulations/cold_email_campaign/outbox/cold_email_3_elena_at_quantumscale_org.eml",
+      "status": "queued",
+      "created_at": "2026-08-11T06:59:13.295134+00:00"
+    },
+    {
+      "queue_id": 4,
+      "recipient_name": "David Miller",
+      "recipient_email": "dmiller@cloudnexus.net",
+      "company": "CloudNexus",
+      "role": "Director of Infrastructure",
+      "subject": "Exclusive AI Automation Partnership for CloudNexus",
+      "draft_path": "/Users/akshjain/AutoFlow/usecase_simulations/cold_email_campaign/outbox/cold_email_4_dmiller_at_cloudnexus_net.eml",
+      "status": "queued",
+      "created_at": "2026-08-11T06:59:13.295488+00:00"
+    }
+  ]
+}

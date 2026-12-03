@@ -1,0 +1,86 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "AutoFlow Workflow Schema",
+  "type": "object",
+  "required": ["title", "trigger", "actions"],
+  "properties": {
+    "title": {
+      "type": "string",
+      "description": "Short summary title of the workflow"
+    },
+    "description": {
+      "type": "string",
+      "description": "Detailed explanation of what this workflow does"
+    },
+    "trigger": {
+      "type": "object",
+      "required": ["type"],
+      "properties": {
+        "type": {
+          "type": "string",
+          "enum": ["manual", "daily", "weekly", "monthly", "specific_date", "on_startup"]
+        },
+        "time": {
+          "type": "string",
+          "description": "HH:MM format for daily/weekly/monthly schedules"
+        },
+        "day_of_week": {
+          "type": "string",
+          "enum": ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday"]
+        },
+        "day_of_month": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 31
+        },
+        "specific_datetime": {
+          "type": "string",
+          "format": "date-time"
+        }
+      }
+    },
+    "actions": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["type", "params"],
+        "properties": {
+          "type": {
+            "type": "string",
+            "enum": [
+              "rename_files",
+              "move_files",
+              "copy_files",
+              "delete_files",
+              "create_folders",
+              "compress_folders",
+              "extract_zip",
+              "merge_pdfs",
+              "convert_md_to_pdf",
+              "generate_readme",
+              "generate_qr_code",
+              "git_commit",
+              "git_push",
+              "backup_folders",
+              "create_project_structure",
+              "organize_downloads",
+              "rename_assignments",
+              "generate_folder_structures",
+              "generate_reports",
+              "send_email",
+              "generate_cold_emails",
+              "run_applescript",
+              "send_whatsapp",
+              "auto_convert_to_pdf"
+            ]
+          },
+          "params": {
+            "type": "object",
+            "additionalProperties": true
+          }
+        }
+      }
+    }
+  }
+}
